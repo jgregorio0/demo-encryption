@@ -1,0 +1,17 @@
+# ===============================
+# DEFAULT PROFILE
+# ===============================
+# APPLICATION
+server:
+  port: 8080
+# SPRING
+spring:
+  application:
+    name: demo-encryption
+    description: demo encryption
+    version: 0.0.1-SNAPSHOT
+# ENCRYPTION
+app:
+  encryption:
+    signature-key: ${ENCRYPTION_KEY:ThisIsAnEncrytionKeyForDevelopment}
+    user-key: ${USER_ENCRYPTION_KEY:ThisIsAnEncrytionKeyForDevelopment}
